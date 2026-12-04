@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ProfitTool — 250+ Free SEO &amp; Web Tools</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <img class="logo" src="icons/icon48.png" alt="ProfitTool logo" width="36" height="36">
+    <div class="brand">
+      <strong>ProfitTool</strong>
+      <span>250+ free SEO &amp; web tools</span>
+    </div>
+    <a class="visit" href="https://profittool.io/" target="_blank" rel="noopener" title="Open ProfitTool">Visit site ↗</a>
+  </header>
+
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="Search 40 tools… e.g. meta tags, JSON, BMI" autocomplete="off" aria-label="Search tools">
+  </div>
+
+  <nav class="chips" id="chips" aria-label="Filter by category"></nav>
+
+  <section class="mini" aria-label="Quick tools">
+    <div class="mini-tabs" role="tablist">
+      <button class="mini-tab active" data-tab="counter" role="tab">Word Counter</button>
+      <button class="mini-tab" data-tab="case" role="tab">Case Converter</button>
+      <button class="mini-tab" data-tab="slug" role="tab">Slug Generator</button>
+    </div>
+
+    <div class="mini-panel active" id="panel-counter">
+      <textarea id="counter-input" rows="3" placeholder="Paste or type text here…"></textarea>
+      <div class="stats" id="counter-stats">
+        <span><b id="stat-words">0</b> words</span>
+        <span><b id="stat-chars">0</b> characters</span>
+        <span><b id="stat-chars-ns">0</b> no spaces</span>
+        <span><b id="stat-sentences">0</b> sentences</span>
+        <span><b id="stat-read">0 min</b> read</span>
+      </div>
+      <a class="full-link" href="https://profittool.io/tools/word-counter" target="_blank" rel="noopener">Full version on ProfitTool → Word &amp; Character Counter</a>
+    </div>
+
+    <div class="mini-panel" id="panel-case">
+      <textarea id="case-input" rows="3" placeholder="Paste or type text here…"></textarea>
+      <div class="btn-row">
+        <button data-case="upper">UPPERCASE</button>
+        <button data-case="lower">lowercase</button>
+        <button data-case="title">Title Case</button>
+        <button data-case="sentence">Sentence case</button>
+        <button data-case="camel">camelCase</button>
+        <button data-case="snake">snake_case</button>
+        <button data-case="kebab">kebab-case</button>
+      </div>
+      <textarea id="case-output" rows="3" readonly placeholder="Converted text appears here…"></textarea>
+      <div class="btn-row">
+        <button id="case-copy">Copy result</button>
+      </div>
+      <a class="full-link" href="https://profittool.io/tools/case-converter" target="_blank" rel="noopener">Full version on ProfitTool → Case Converter</a>
+    </div>
+
+    <div class="mini-panel" id="panel-slug">
+      <input id="slug-input" type="text" placeholder="Type a title, e.g. Best SEO Tools for 2026">
+      <div class="slug-out" id="slug-output">your-seo-friendly-slug</div>
+      <div class="btn-row">
+        <button id="slug-copy">Copy slug</button>
+      </div>
+      <a class="full-link" href="https://profittool.io/tools/slugify" target="_blank" rel="noopener">Full version on ProfitTool → URL Slug Generator</a>
+    </div>
+    <p class="offline-note">Quick tools run fully offline in this popup — nothing you type leaves your browser.</p>
+  </section>
+
+  <section id="fav-section" class="fav-section" hidden>
+    <h2>★ Favourites</h2>
+    <ul class="tool-list" id="fav-list"></ul>
+  </section>
+
+  <section id="recent-section" class="fav-section" hidden>
+    <h2>🕒 Recent</h2>
+    <ul class="tool-list" id="recent-list"></ul>
+  </section>
+
+  <main>
+    <h2 id="list-heading">All tools <span id="count"></span></h2>
+    <ul class="tool-list" id="tool-list"></ul>
+    <p id="empty" class="empty" hidden>No tools match your search. <a href="https://profittool.io/tools" target="_blank" rel="noopener">Browse all 250+ tools on ProfitTool →</a></p>
+    <p class="more">Showing 40 popular tools — <a href="https://profittool.io/tools" target="_blank" rel="noopener">see all 250+ tools on profittool.io →</a></p>
+  </main>
+
+  <footer class="footer">
+    Powered by <a href="https://profittool.io/" target="_blank" rel="noopener"><strong>ProfitTool</strong> — https://profittool.io</a> — 250+ free tools
+  </footer>
+
+<script src="popup.js"></script>
+</body>
+</html>
